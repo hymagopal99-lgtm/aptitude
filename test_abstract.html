@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Abstract Data Test</title>
+</head>
+
+<body>
+    <h1>Abstract Module Data Test</h1>
+    <div id="output"></div>
+
+    <script src="data/abstract_data.js"></script>
+    <script>
+        const output = document.getElementById('output');
+
+        if (typeof ABSTRACT_DATA === 'undefined') {
+            output.innerHTML = '<p style="color:red">ERROR: ABSTRACT_DATA not loaded!</p>';
+        } else {
+            let html = '<h2>Data Loaded Successfully!</h2>';
+            html += '<h3>Easy Level: ' + ABSTRACT_DATA.easy.length + ' questions</h3>';
+            html += '<ul>';
+            ABSTRACT_DATA.easy.slice(0, 3).forEach(q => {
+                html += '<li>' + q.question + '</li>';
+            });
+            html += '</ul>';
+
+            html += '<h3>Intermediate Level: ' + ABSTRACT_DATA.intermediate.length + ' questions</h3>';
+            html += '<ul>';
+            ABSTRACT_DATA.intermediate.slice(0, 3).forEach(q => {
+                html += '<li>' + q.question + '</li>';
+            });
+            html += '</ul>';
+
+            html += '<h3>Tough Level: ' + ABSTRACT_DATA.tough.length + ' questions</h3>';
+            html += '<ul>';
+            ABSTRACT_DATA.tough.slice(0, 3).forEach(q => {
+                html += '<li>' + q.question + '</li>';
+            });
+            html += '</ul>';
+
+            output.innerHTML = html;
+        }
+
+        if (typeof ABSTRACT_ALL_SETS === 'undefined') {
+            output.innerHTML += '<p style="color:red">ERROR: ABSTRACT_ALL_SETS not loaded!</p>';
+        } else {
+            output.innerHTML += '<p style="color:green">ABSTRACT_ALL_SETS loaded correctly!</p>';
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,58 @@
+Create a Numerical Aptitude Test  with three difficulty levels:
+
+1. Easy Level – For students of 1st to 7th class
+2. Intermediate Level – For students of 8th to 12th class
+3. Tough Level – For students of 12th to Post-Graduation
+
+INSTRUCTIONS:
+
+Collect real-world numerical data from the internet (such as prices, distances, statistics, measurements, simple financial numbers, population figures, sports scores, etc.).
+ Ensure all data is accurate and properly referenced.
+ Strictly avoid any fictional or made-up data.
+ Prepare 25 questions for each level (a total of 75 questions).
+ Provide answers and step-by-step solutions for each question.
+
+CONTENT GUIDELINES:
+
+1. EASY LEVEL (1st–7th Class)
+
+Use very simple numbers and real-life examples such as:
+
+Prices of items from online stores
+Weights, lengths, time, speed
+Basic addition, subtraction, multiplication, division
+Simple comparisons
+  Ensure questions are child-friendly.
+
+2. INTERMEDIATE LEVEL (8th–12th Class)
+
+Use moderate difficulty:
+
+Percentages, profit & loss, discount (use real product prices)
+Time & work
+Speed, distance, time
+Simple algebra from real-world contexts
+Data from internet tables or charts
+
+3. TOUGH LEVEL (12th–PG Level)
+
+Use advanced real-world numerical data:
+
+Economics/finance data (inflation, GDP, interest rates)
+Scientific/engineering calculations
+Higher algebra, probability, statistics (using online datasets)
+Data interpretation from real reports, surveys, articles
+
+DELIVERY FORMAT:
+
+Provide the output in this structure:
+
+1. Easy Level Questions (25) + Answers + Solutions
+2. Intermediate Level Questions (25) + Answers + Solutions
+3. Tough Level Questions (25) + Answers + Solutions
+
+Make sure:
+
+ Questions are **clear, practical, and sourced from the internet.
+ Answer key is **accurate**.
+ Cite the data sources at the end.

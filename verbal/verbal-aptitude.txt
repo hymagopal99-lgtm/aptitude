@@ -1,0 +1,86 @@
+
+Create a Verbal Aptitude Test containing three difficulty levels
+
+1. Easy Level
+2. Intermediate Level
+3. Tough Level
+
+Use **real examples, words, and sentences from the internet**, such as:
+
+  * News headlines
+  * Dictionary definitions
+  * Short articles
+  * Blogs
+  * Online reading passages
+* Ensure the data is **accurate and properly referenced**.
+* Create **25 questions for each level** (total 75 questions).
+* Include **answers + explanations** for every question.
+* Use a mix of question types:
+
+  * Synonyms / Antonyms
+  * Reading comprehension
+  * Sentence correction
+  * Error spotting
+  * Vocabulary
+  * Jumbled sentences
+  * Meaning-based questions
+  * Contextual usage (from internet sentences)
+
+
+1. EASY LEVEL
+
+Use:
+
+* Very simple vocabulary
+* Short sentences from kids’ articles or basic news
+* Simple fill-in-the-blanks
+* Small comprehension passages
+* Words commonly taught in school
+
+
+2. INTERMEDIATE LEVEL 
+
+Use:
+
+* Real sentences from news websites
+* Definitions from online dictionaries
+* Medium-difficulty reading passages
+* Grammar correction
+* Moderate vocabulary
+
+Include:
+
+* Synonyms
+* Antonyms
+* Active/passive
+* Direct/indirect speech
+* Sentence improvement
+
+3. TOUGH LEVEL (UG–PG Standard)
+
+Use:
+
+* Sentences or paragraphs from research articles
+* Editorials
+* Academic content
+* Advanced vocabulary (source from internet dictionaries or academic sites)
+* Critical reading & inference questions
+
+Include:
+
+* High-level RC (Reading Comprehension)
+* Parajumbles
+* Logical verbal reasoning
+* Tone & attitude detection
+* Advanced grammar questions
+
+OUTPUT STRUCTURE:
+
+Give the test in this format:
+
+give the questions in multiple choice pattern, answer key should be shown after finishing the test.
+use controlars like save with individual user, pause, exit 
+
+* Cite all internet sources used (news articles, dictionary definitions, passages, etc.) in a list.
+* Ensure all examples are **genuine, real-world, and verifiable**.
+

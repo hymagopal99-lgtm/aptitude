@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aptitude Mastery Suite</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Background Elements -->
+    <div class="background-orb orb-1"></div>
+    <div class="background-orb orb-2"></div>
+    <div class="background-orb orb-3"></div>
+
+    <div class="app-container">
+
+        <!-- 1. Welcome Screen -->
+        <section id="welcome-screen" class="screen active">
+            <header class="app-header">
+                <div class="logo">Aptitude<span>Master</span></div>
+            </header>
+            <div class="welcome-content glass-panel">
+                <h1>Unlock Your <br><span class="highlight">Potential</span></h1>
+                <p>Comprehensive training in Logical, Verbal, and Numerical reasoning.</p>
+
+                <div class="input-group">
+                    <label
+                        style="display:block; margin-bottom:8px; color:var(--text-muted); font-size:0.9rem;">Identity</label>
+                    <input type="text" id="username-input" placeholder="Enter Username" autocomplete="off"
+                        style="margin-bottom: 15px;">
+
+                    <label style="display:block; margin-bottom:8px; color:var(--text-muted); font-size:0.9rem;">Security
+                        Key (Optional)</label>
+                    <input type="password" id="password-input" placeholder="••••••••"
+                        style="margin-bottom: 15px; width: 100%; padding: 15px; background: rgba(0, 0, 0, 0.2); border: 2px solid var(--glass-border); border-radius: 12px; color: white; outline: none;">
+
+                    <label
+                        style="display:block; margin-bottom:8px; color:var(--text-muted); font-size:0.9rem;">Role</label>
+                    <select id="role-select"
+                        style="width: 100%; padding: 15px; background: rgba(0, 0, 0, 0.2); border: 2px solid var(--glass-border); border-radius: 12px; color: white; outline: none;">
+                        <option value="student">Student</option>
+                        <option value="professional">Professional</option>
+                        <option value="job_seeker">Job Seeker</option>
+                    </select>
+                </div>
+
+                <div class="action-buttons">
+                    <button id="btn-start-app" class="btn primary">Enter Portal</button>
+                    <button id="btn-resume-app" class="btn secondary" disabled>Resume Session</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Dashboard (Category Selection) -->
+        <section id="dashboard-screen" class="screen">
+            <header class="app-header">
+                <div class="logo">Welcome, <span id="display-username">User</span></div>
+                <button id="btn-logout" class="btn-text">Logout</button>
+            </header>
+
+            <!-- Score Tracker Overview -->
+            <div class="glass-panel-sm"
+                style="margin-bottom: 20px; display: flex; justify-content: space-around; align-items: center; text-align: center;">
+                <div class="tracker-item">
+                    <div class="stat-value" id="dash-total-score">0</div>
+                    <div class="stat-label">Total Points</div>
+                </div>
+                <div class="tracker-item">
+                    <div class="stat-value" id="dash-tests-taken">0</div>
+                    <div class="stat-label">Tests Taken</div>
+                </div>
+                <div class="tracker-item">
+                    <div class="stat-value" id="dash-avg-accuracy">0%</div>
+                    <div class="stat-label">Avg Accuracy</div>
+                </div>
+            </div>
+
+            <h2 class="section-title">Select Module</h2>
+            <div class="module-grid">
+                <div class="module-card" onclick="selectMainCategory('easy')" style="border-color: var(--success);">
+                    <div class="icon">🟢</div>
+                    <h3>Easy Level</h3>
+                    <p>Foundation questions from all aptitude topics.</p>
+                </div>
+                <div class="module-card" onclick="selectMainCategory('intermediate')"
+                    style="border-color: var(--primary);">
+                    <div class="icon">🔵</div>
+                    <h3>Medium Level</h3>
+                    <p>Intermediate challenges to test your skills.</p>
+                </div>
+                <div class="module-card" onclick="selectMainCategory('tough')" style="border-color: var(--error);">
+                    <div class="icon">🔴</div>
+                    <h3>Tough Level</h3>
+                    <p>Advanced problems for competitive exam prep.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Setup Screen (New) -->
+        <section id="setup-screen" class="screen">
+            <header class="sub-header">
+                <button id="btn-back-dashboard" class="btn-icon">←</button>
+                <h2>Configure <span id="setup-module-name">Module</span></h2>
+            </header>
+
+            <div class="glass-panel setup-panel">
+                <div class="setup-group">
+                    <h3>Select Challenge</h3>
+                    <div class="chip-grid" id="set-selection">
+                        <!-- Injected via JS -->
+                    </div>
+                </div>
+
+                <div class="setup-group" style="display:none;">
+                    <h3>2. Select Difficulty Level</h3>
+                    <div class="chip-grid" id="level-selection">
+                        <button class="chip active" onclick="selectLevel('easy')">Easy</button>
+                        <button class="chip" onclick="selectLevel('intermediate')">Intermediate</button>
+                        <button class="chip" onclick="selectLevel('tough')">Tough</button>
+                        <button class="chip" onclick="selectLevel('all')">Full Course (All)</button>
+                    </div>
+                </div>
+
+                <div class="action-buttons-center">
+                    <button id="btn-start-challenge" class="btn primary large-btn">Start Challenge</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Test Interface -->
+        <section id="test-screen" class="screen">
+            <header class="test-header glass-panel-sm">
+                <div class="header-left">
+                    <span id="current-module" class="badge">Logical</span>
+                    <span id="current-level" class="badge level-badge">Easy</span>
+                </div>
+                <div class="timer-display">
+                    <span class="icon-timer">⏱</span>
+                    <span id="timer">00:00</span>
+                </div>
+                <div class="header-right">
+                    <button id="btn-pause" class="btn-icon">⏸</button>
+                    <button id="btn-save-exit" class="btn-icon">💾</button>
+                </div>
+            </header>
+
+            <div class="progress-container">
+                <div id="progress-bar" class="progress-bar"></div>
+            </div>
+
+            <div class="question-container glass-panel">
+                <div class="question-meta">
+                    <span class="q-number">Question <span id="q-current">1</span>/<span id="q-total">25</span></span>
+                    <span id="q-type" class="q-type">Type</span>
+                </div>
+                <h2 id="question-text" class="question-text">Loading...</h2>
+                <div id="options-container" class="options-grid">
+                    <!-- Options injected here -->
+                </div>
+            </div>
+
+            <div class="test-footer">
+                <button id="btn-back-to-setup" class="btn-text">← Back to Setup</button>
+                <button id="btn-quit" class="btn-text danger">Exit Module</button>
+            </div>
+        </section>
+
+        <!-- Pause Modal -->
+        <div id="pause-modal" class="modal">
+            <div class="modal-content glass-panel">
+                <h2>Paused</h2>
+                <p>Your progress is frozen.</p>
+                <div class="modal-actions">
+                    <button id="btn-resume" class="btn primary">Resume</button>
+                    <button id="btn-save-modal" class="btn secondary">Save & Quit</button>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- 3.5 Level Complete Screen -->
+        <section id="level-complete-screen" class="screen">
+            <header class="review-header glass-panel-sm">
+                <button id="btn-back-level-complete" class="btn-icon">←</button>
+                <h2 style="margin: 0;">Level Complete!</h2>
+                <div style="width: 100px;"></div> <!-- Spacer for centering -->
+            </header>
+            <div class="result-content glass-panel">
+                <h2>Level Complete!</h2>
+                <div class="level-stats">
+                    <div class="stat-card">
+                        <div class="stat-label">Level</div>
+                        <div class="stat-value" id="completed-level">Easy</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">Score</div>
+                        <div class="stat-value" id="level-score">0/25</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">Accuracy</div>
+                        <div class="stat-value" id="level-accuracy">0%</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">Time</div>
+                        <div class="stat-value" id="level-time">00:00</div>
+                    </div>
+                </div>
+
+                <div class="performance-breakdown">
+                    <h3>Performance Analysis</h3>
+                    <div class="breakdown-item">
+                        <span class="breakdown-label">Correct Answers</span>
+                        <div class="breakdown-bar">
+                            <div class="breakdown-fill correct" id="correct-bar" style="width: 0%"></div>
+                        </div>
+                        <span class="breakdown-value" id="correct-count">0</span>
+                    </div>
+                    <div class="breakdown-item">
+                        <span class="breakdown-label">Incorrect Answers</span>
+                        <div class="breakdown-bar">
+                            <div class="breakdown-fill incorrect" id="incorrect-bar" style="width: 0%"></div>
+                        </div>
+                        <span class="breakdown-value" id="incorrect-count">0</span>
+                    </div>
+                </div>
+
+                <!-- Detailed Answer Breakdown -->
+                <div class="answers-breakdown">
+                    <h3>Answer Breakdown</h3>
+                    <div id="level-answers-list" class="level-answers-list">
+                        <!-- Answers will be populated here by JavaScript -->
+                    </div>
+                </div>
+
+                <div class="result-actions">
+                    <button id="btn-continue-next" class="btn primary">Continue to Next Level</button>
+                    <button id="btn-try-another-level" class="btn secondary">Try Another Level</button>
+                    <button id="btn-review-level" class="btn secondary">Review Answers</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Result Screen -->
+
+        <section id="result-screen" class="screen">
+            <div class="result-content glass-panel">
+                <h2>Module Complete</h2>
+                <div class="score-circle">
+                    <span id="final-score">0</span>
+                    <span class="total">/ 75</span>
+                </div>
+                <p class="performance-text" id="performance-text">Excellent Work!</p>
+
+                <div class="result-actions">
+                    <button id="btn-review" class="btn primary">Review Answers</button>
+                    <button id="btn-dashboard" class="btn secondary">Back to Dashboard</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Review Screen -->
+        <section id="review-screen" class="screen">
+            <header class="review-header glass-panel-sm">
+                <button id="btn-back-result" class="btn-icon">← Back</button>
+                <h2>Review</h2>
+            </header>
+            <div id="review-list" class="review-list glass-panel">
+                <!-- Review items -->
+            </div>
+            <div class="result-actions" style="margin-top: 20px;">
+                <button id="btn-back-from-review" class="btn primary">← Back to Results</button>
+                <button id="btn-setup-from-review" class="btn secondary">Try Another Level</button>
+                <button id="btn-dashboard-from-review" class="btn secondary">Back to Dashboard</button>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Data Loaded First -->
+    <script src="data/logical_data.js"></script>
+    <script src="data/verbal_data.js"></script>
+    <script src="data/numerical_data.js"></script>
+    <script src="data/abstract_data.js"></script>
+    <script src="data/spatial_data.js"></script>
+    <script src="data/mechanical_data.js"></script>
+    <script src="data/clerical_data.js"></script>
+    <script src="data/quantitative_data.js"></script>
+    <script src="data/technical_data.js"></script>
+    <script src="data/personality_data.js"></script>
+    <script src="data/career_data.js"></script>
+    <!-- Main Logic -->
+    <script src="script.js"></script>
+    <!-- Fix for level complete screen -->
+    <script src="fix_level_complete.js"></script>
+    <!-- Diagnostic -->
+    <script src="diagnostic.js"></script>
+</body>
+
+</html>

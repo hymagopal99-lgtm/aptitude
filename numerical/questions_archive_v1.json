@@ -1,0 +1,977 @@
+[
+    {
+        "id": 1,
+        "level": "Easy",
+        "text": "A shopkeeper sells eggs at ₹7 per egg. How much will a dozen (12) eggs cost?",
+        "options": [
+            "₹72",
+            "₹80",
+            "₹84",
+            "₹90"
+        ],
+        "correctIndex": 2,
+        "solution": "12 eggs × ₹7 = ₹84."
+    },
+    {
+        "id": 2,
+        "level": "Easy",
+        "text": "A packet of milk costs ₹54. How much do 3 packets cost?",
+        "options": [
+            "₹152",
+            "₹162",
+            "₹118",
+            "₹154"
+        ],
+        "correctIndex": 1,
+        "solution": "54 × 3 = 162."
+    },
+    {
+        "id": 3,
+        "level": "Easy",
+        "text": "Rohit Sharma scored 64 runs in an ODI match. How many more runs did he need to complete a century (100 runs)?",
+        "options": [
+            "46",
+            "34",
+            "36",
+            "44"
+        ],
+        "correctIndex": 2,
+        "solution": "100 - 64 = 36."
+    },
+    {
+        "id": 4,
+        "level": "Easy",
+        "text": "If a tomato costs ₹80 per kg, what is the cost of 500 grams?",
+        "options": [
+            "₹40",
+            "₹50",
+            "₹30",
+            "₹45"
+        ],
+        "correctIndex": 0,
+        "solution": "500g is half a kg. 80 / 2 = 40."
+    },
+    {
+        "id": 5,
+        "level": "Easy",
+        "text": "A train travels 60 km in 1 hour. How far will it travel in 3 hours?",
+        "options": [
+            "120 km",
+            "150 km",
+            "180 km",
+            "200 km"
+        ],
+        "correctIndex": 2,
+        "solution": "60 × 3 = 180."
+    },
+    {
+        "id": 6,
+        "level": "Easy",
+        "text": "You have a ₹500 note. You buy a notebook for ₹120. How much change do you get?",
+        "options": [
+            "₹350",
+            "₹380",
+            "₹420",
+            "₹280"
+        ],
+        "correctIndex": 1,
+        "solution": "500 - 120 = 380."
+    },
+    {
+        "id": 7,
+        "level": "Easy",
+        "text": "A school class has 45 students. 20 are boys. How many are girls?",
+        "options": [
+            "20",
+            "35",
+            "25",
+            "15"
+        ],
+        "correctIndex": 2,
+        "solution": "45 - 20 = 25."
+    },
+    {
+        "id": 8,
+        "level": "Easy",
+        "text": "A movie starts at 2:00 PM and ends at 4:30 PM. How long is the movie?",
+        "options": [
+            "2 hours",
+            "2 hours 15 mins",
+            "2 hours 30 mins",
+            "3 hours"
+        ],
+        "correctIndex": 2,
+        "solution": "2:00 to 4:30 is 2hr 30m."
+    },
+    {
+        "id": 9,
+        "level": "Easy",
+        "text": "1 kg of rice costs ₹60. What is the cost of 4 kg?",
+        "options": [
+            "₹220",
+            "₹230",
+            "₹240",
+            "₹250"
+        ],
+        "correctIndex": 2,
+        "solution": "60 × 4 = 240."
+    },
+    {
+        "id": 10,
+        "level": "Easy",
+        "text": "Virat Kohli hit 5 fours in an innings. How many runs did he score from boundaries? (1 four = 4 runs)",
+        "options": [
+            "16",
+            "20",
+            "24",
+            "12"
+        ],
+        "correctIndex": 1,
+        "solution": "5 × 4 = 20."
+    },
+    {
+        "id": 11,
+        "level": "Easy",
+        "text": "The detailed price of a chocolate is ₹10. If you buy 8 chocolates, how much do you pay?",
+        "options": [
+            "₹70",
+            "₹80",
+            "₹88",
+            "₹78"
+        ],
+        "correctIndex": 1,
+        "solution": "10 × 8 = 80."
+    },
+    {
+        "id": 12,
+        "level": "Easy",
+        "text": "A bus has 50 seats. 15 seats are empty. How many passengers are on the bus?",
+        "options": [
+            "30",
+            "35",
+            "40",
+            "25"
+        ],
+        "correctIndex": 1,
+        "solution": "50 - 15 = 35."
+    },
+    {
+        "id": 13,
+        "level": "Easy",
+        "text": "Add these weights: 2 kg 500 g + 1 kg 200 g.",
+        "options": [
+            "3 kg 600 g",
+            "3 kg 700 g",
+            "4 kg",
+            "3 kg 500 g"
+        ],
+        "correctIndex": 1,
+        "solution": "2+1=3kg, 500+200=700g."
+    },
+    {
+        "id": 14,
+        "level": "Easy",
+        "text": "There are 7 days in a week. How many days are there in 4 weeks?",
+        "options": [
+            "21",
+            "35",
+            "28",
+            "30"
+        ],
+        "correctIndex": 2,
+        "solution": "7 × 4 = 28."
+    },
+    {
+        "id": 15,
+        "level": "Easy",
+        "text": "A toy car costs ₹150. A discount of ₹20 is given. What is the final price?",
+        "options": [
+            "₹120",
+            "₹130",
+            "₹140",
+            "₹170"
+        ],
+        "correctIndex": 1,
+        "solution": "150 - 20 = 130."
+    },
+    {
+        "id": 16,
+        "level": "Easy",
+        "text": "Find the perimeter of a square with side 5 cm. (Perimeter = 4 × side)",
+        "options": [
+            "15 cm",
+            "20 cm",
+            "25 cm",
+            "10 cm"
+        ],
+        "correctIndex": 1,
+        "solution": "4 × 5 = 20."
+    },
+    {
+        "id": 17,
+        "level": "Easy",
+        "text": "100 divided by 4 is?",
+        "options": [
+            "20",
+            "25",
+            "30",
+            "24"
+        ],
+        "correctIndex": 1,
+        "solution": "100/4 = 25."
+    },
+    {
+        "id": 18,
+        "level": "Easy",
+        "text": "Which number is greater: 543 or 534?",
+        "options": [
+            "534",
+            "543",
+            "Both are equal",
+            "None"
+        ],
+        "correctIndex": 1,
+        "solution": "543 > 534."
+    },
+    {
+        "id": 19,
+        "level": "Easy",
+        "text": "What comes next in the pattern: 2, 4, 6, 8, ...?",
+        "options": [
+            "9",
+            "11",
+            "10",
+            "12"
+        ],
+        "correctIndex": 2,
+        "solution": "Adding 2."
+    },
+    {
+        "id": 20,
+        "level": "Easy",
+        "text": "A water bottle holds 1 liter. How many milliliters is that?",
+        "options": [
+            "100 ml",
+            "500 ml",
+            "1000 ml",
+            "10 ml"
+        ],
+        "correctIndex": 2,
+        "solution": "1 L = 1000 ml."
+    },
+    {
+        "id": 21,
+        "level": "Easy",
+        "text": "3 friends share 12 cookies equally. How many does each get?",
+        "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+        ],
+        "correctIndex": 1,
+        "solution": "12 / 3 = 4."
+    },
+    {
+        "id": 22,
+        "level": "Easy",
+        "text": "A rectangle has length 4 cm and width 3 cm. What is its Area?",
+        "options": [
+            "7 sq cm",
+            "10 sq cm",
+            "14 sq cm",
+            "12 sq cm"
+        ],
+        "correctIndex": 3,
+        "solution": "4 × 3 = 12."
+    },
+    {
+        "id": 23,
+        "level": "Easy",
+        "text": "If today is Monday, what day will it be after 2 days?",
+        "options": [
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+        ],
+        "correctIndex": 1,
+        "solution": "Mon -> Tue -> Wed."
+    },
+    {
+        "id": 24,
+        "level": "Easy",
+        "text": "15 + 25 - 10 = ?",
+        "options": [
+            "20",
+            "40",
+            "30",
+            "35"
+        ],
+        "correctIndex": 2,
+        "solution": "40 - 10 = 30."
+    },
+    {
+        "id": 25,
+        "level": "Easy",
+        "text": "A cricket over has 6 balls. How many balls are in 5 overs?",
+        "options": [
+            "25",
+            "35",
+            "30",
+            "36"
+        ],
+        "correctIndex": 2,
+        "solution": "6 × 5 = 30."
+    },
+    {
+        "id": 26,
+        "level": "Intermediate",
+        "text": "Inflation in India is approx 6.2%. If a basket of goods cost ₹1000 last year, what is the cost now?",
+        "options": [
+            "₹1050",
+            "₹1060",
+            "₹1062",
+            "₹1100"
+        ],
+        "correctIndex": 2,
+        "solution": "1000 + 6.2% = 1062."
+    },
+    {
+        "id": 27,
+        "level": "Intermediate",
+        "text": "A laptop costs ₹40,000. 10% discount offered. Selling price?",
+        "options": [
+            "₹34,000",
+            "₹36,000",
+            "₹38,000",
+            "₹39,000"
+        ],
+        "correctIndex": 1,
+        "solution": "40k - 4k = 36k."
+    },
+    {
+        "id": 28,
+        "level": "Intermediate",
+        "text": "Vande Bharat travels 500 km in 5 hours. Average speed?",
+        "options": [
+            "80 km/hr",
+            "90 km/hr",
+            "100 km/hr",
+            "120 km/hr"
+        ],
+        "correctIndex": 2,
+        "solution": "500/5 = 100."
+    },
+    {
+        "id": 29,
+        "level": "Intermediate",
+        "text": "GST is 5%. Bill is ₹800. Tax amount?",
+        "options": [
+            "₹35",
+            "₹40",
+            "₹45",
+            "₹50"
+        ],
+        "correctIndex": 1,
+        "solution": "5% of 800 is 40."
+    },
+    {
+        "id": 30,
+        "level": "Intermediate",
+        "text": "Rohit's avg is 49. He scores 0. New avg?",
+        "options": [
+            "Increases",
+            "Decreases",
+            "Remains same",
+            "Becomes 50"
+        ],
+        "correctIndex": 1,
+        "solution": "Score < Avg decreases Avg."
+    },
+    {
+        "id": 31,
+        "level": "Intermediate",
+        "text": "Annual salary ₹3,00,000. Monthly salary?",
+        "options": [
+            "₹20,000",
+            "₹25,000",
+            "₹30,000",
+            "₹28,000"
+        ],
+        "correctIndex": 1,
+        "solution": "3L / 12 = 25k."
+    },
+    {
+        "id": 32,
+        "level": "Intermediate",
+        "text": "18% GST on ₹10,000 phone. Final price?",
+        "options": [
+            "₹11,000",
+            "₹11,500",
+            "₹11,800",
+            "₹12,000"
+        ],
+        "correctIndex": 2,
+        "solution": "10k + 1.8k = 11.8k."
+    },
+    {
+        "id": 33,
+        "level": "Intermediate",
+        "text": "Train 200m crosses pole in 10s. Speed in km/hr?",
+        "options": [
+            "54 km/hr",
+            "60 km/hr",
+            "72 km/hr",
+            "80 km/hr"
+        ],
+        "correctIndex": 2,
+        "solution": "20 m/s * 3.6 = 72 km/h."
+    },
+    {
+        "id": 34,
+        "level": "Intermediate",
+        "text": "20 men do job in 10 days. 10 men take?",
+        "options": [
+            "5 days",
+            "10 days",
+            "15 days",
+            "20 days"
+        ],
+        "correctIndex": 3,
+        "solution": "Half men = Double time."
+    },
+    {
+        "id": 35,
+        "level": "Intermediate",
+        "text": "25% of 600?",
+        "options": [
+            "100",
+            "125",
+            "150",
+            "200"
+        ],
+        "correctIndex": 2,
+        "solution": "600/4 = 150."
+    },
+    {
+        "id": 36,
+        "level": "Intermediate",
+        "text": "Buy ₹500, Sell ₹600. Profit %?",
+        "options": [
+            "10%",
+            "15%",
+            "20%",
+            "25%"
+        ],
+        "correctIndex": 2,
+        "solution": "100/500 = 20%."
+    },
+    {
+        "id": 37,
+        "level": "Intermediate",
+        "text": "Delhi-Mumbai 1400km in 2 hrs (flight). Avg Speed?",
+        "options": [
+            "600 km/hr",
+            "650 km/hr",
+            "700 km/hr",
+            "750 km/hr"
+        ],
+        "correctIndex": 2,
+        "solution": "1400/2 = 700."
+    },
+    {
+        "id": 38,
+        "level": "Intermediate",
+        "text": "3x + 10 = 25. x = ?",
+        "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+        ],
+        "correctIndex": 2,
+        "solution": "3x=15, x=5."
+    },
+    {
+        "id": 39,
+        "level": "Intermediate",
+        "text": "Need 8 runs/over for 10 overs. Target?",
+        "options": [
+            "70",
+            "75",
+            "80",
+            "85"
+        ],
+        "correctIndex": 2,
+        "solution": "8*10=80."
+    },
+    {
+        "id": 40,
+        "level": "Intermediate",
+        "text": "SI on ₹10k, 6%, 2 years?",
+        "options": [
+            "₹1,000",
+            "₹1,200",
+            "₹1,500",
+            "₹2,000"
+        ],
+        "correctIndex": 1,
+        "solution": "10000*6*2/100 = 1200."
+    },
+    {
+        "id": 41,
+        "level": "Intermediate",
+        "text": "Ratio Boys:Girls 2:3. 20 Boys. How many Girls?",
+        "options": [
+            "20",
+            "25",
+            "30",
+            "35"
+        ],
+        "correctIndex": 2,
+        "solution": "2u=20, 1u=10, 3u=30."
+    },
+    {
+        "id": 42,
+        "level": "Intermediate",
+        "text": "Area circle radius 7cm?",
+        "options": [
+            "144",
+            "154",
+            "132",
+            "160"
+        ],
+        "correctIndex": 1,
+        "solution": "22/7 * 49 = 154."
+    },
+    {
+        "id": 43,
+        "level": "Intermediate",
+        "text": "Avg of 40, 50, 60?",
+        "options": [
+            "45",
+            "50",
+            "55",
+            "60"
+        ],
+        "correctIndex": 1,
+        "solution": "Middle value 50."
+    },
+    {
+        "id": 44,
+        "level": "Intermediate",
+        "text": "5.5 hours in minutes?",
+        "options": [
+            "300",
+            "310",
+            "330",
+            "350"
+        ],
+        "correctIndex": 2,
+        "solution": "5.5 * 60 = 330."
+    },
+    {
+        "id": 45,
+        "level": "Intermediate",
+        "text": "20 km/l mileage. Petrol for 400km?",
+        "options": [
+            "15 L",
+            "20 L",
+            "25 L",
+            "30 L"
+        ],
+        "correctIndex": 1,
+        "solution": "400/20 = 20."
+    },
+    {
+        "id": 46,
+        "level": "Intermediate",
+        "text": "1 USD = ₹84. $100 = ?",
+        "options": [
+            "₹8000",
+            "₹8200",
+            "₹8400",
+            "₹8500"
+        ],
+        "correctIndex": 2,
+        "solution": "8400."
+    },
+    {
+        "id": 47,
+        "level": "Intermediate",
+        "text": "400m in 50s. Speed m/s?",
+        "options": [
+            "6",
+            "8",
+            "10",
+            "5"
+        ],
+        "correctIndex": 1,
+        "solution": "400/50 = 8."
+    },
+    {
+        "id": 48,
+        "level": "Intermediate",
+        "text": "30% of 60 students like football. Count?",
+        "options": [
+            "15",
+            "18",
+            "20",
+            "24"
+        ],
+        "correctIndex": 1,
+        "solution": "0.3 * 60 = 18."
+    },
+    {
+        "id": 49,
+        "level": "Intermediate",
+        "text": "SP=120, Loss=20. CP?",
+        "options": [
+            "100",
+            "130",
+            "140",
+            "150"
+        ],
+        "correctIndex": 2,
+        "solution": "CP = SP+Loss = 140."
+    },
+    {
+        "id": 50,
+        "level": "Intermediate",
+        "text": "Cube of 5?",
+        "options": [
+            "25",
+            "100",
+            "125",
+            "150"
+        ],
+        "correctIndex": 2,
+        "solution": "5*5*5 = 125."
+    },
+    {
+        "id": 51,
+        "level": "Tough",
+        "text": "GDP $4T to $5T in 3 years. CAGR?",
+        "options": [
+            "6.5%",
+            "7.7%",
+            "8.5%",
+            "9.2%"
+        ],
+        "correctIndex": 1,
+        "solution": "1.25^(1/3) ~ 7.7%."
+    },
+    {
+        "id": 52,
+        "level": "Tough",
+        "text": "Sensex 72k to 85k. % Gain?",
+        "options": [
+            "~15%",
+            "~18%",
+            "~22%",
+            "~25%"
+        ],
+        "correctIndex": 1,
+        "solution": "13/72 ~ 18%."
+    },
+    {
+        "id": 53,
+        "level": "Tough",
+        "text": "200M barrels oil @ $80, rate ₹84. Total INR?",
+        "options": [
+            "₹1.34 Lakh Cr",
+            "₹13k Cr",
+            "₹1344 Cr",
+            "₹50k Cr"
+        ],
+        "correctIndex": 0,
+        "solution": "1.34 Lakh Crore."
+    },
+    {
+        "id": 54,
+        "level": "Tough",
+        "text": "Light speed 3x10^8 m/s. Dist in 1 hr (km)?",
+        "options": [
+            "1.08x10^7",
+            "1.08x10^9",
+            "3.6x10^8",
+            "9.46x10^12"
+        ],
+        "correctIndex": 1,
+        "solution": "1.08 billion km."
+    },
+    {
+        "id": 55,
+        "level": "Tough",
+        "text": "Pop 1M, rate 10%, 2 years?",
+        "options": [
+            "1.1M",
+            "1.2M",
+            "1.21M",
+            "1.22M"
+        ],
+        "correctIndex": 2,
+        "solution": "1.1^2 = 1.21."
+    },
+    {
+        "id": 56,
+        "level": "Tough",
+        "text": "Molecules in 36g water?",
+        "options": [
+            "6e23",
+            "1.2e24",
+            "3e23",
+            "1e24"
+        ],
+        "correctIndex": 1,
+        "solution": "2 moles * 6e23 = 1.2e24."
+    },
+    {
+        "id": 57,
+        "level": "Tough",
+        "text": "Sum doubles in 5 yrs (CI). 8 times in?",
+        "options": [
+            "10",
+            "15",
+            "20",
+            "25"
+        ],
+        "correctIndex": 1,
+        "solution": "2^3 -> 5*3=15."
+    },
+    {
+        "id": 58,
+        "level": "Tough",
+        "text": "Delhi density 14000, Sikkim 100. Ratio?",
+        "options": [
+            "14",
+            "100",
+            "140",
+            "1400"
+        ],
+        "correctIndex": 2,
+        "solution": "14000/100 = 140."
+    },
+    {
+        "id": 59,
+        "level": "Tough",
+        "text": "Prob of 3 Heads in row?",
+        "options": [
+            "1/2",
+            "1/4",
+            "1/6",
+            "1/8"
+        ],
+        "correctIndex": 3,
+        "solution": "0.5^3 = 0.125."
+    },
+    {
+        "id": 60,
+        "level": "Tough",
+        "text": "E=hf. h=6.6e-34, f=5e14. E?",
+        "options": [
+            "3.3e-19",
+            "3.3e-20",
+            "1.1e-19",
+            "6.6e-19"
+        ],
+        "correctIndex": 0,
+        "solution": "33e-20 = 3.3e-19."
+    },
+    {
+        "id": 61,
+        "level": "Tough",
+        "text": "Nominal 10%, Inflation 6%. Real?",
+        "options": [
+            "16%",
+            "10%",
+            "4%",
+            "-4%"
+        ],
+        "correctIndex": 2,
+        "solution": "10-6=4%."
+    },
+    {
+        "id": 62,
+        "level": "Tough",
+        "text": "Price 25k, PE 25. EPS?",
+        "options": [
+            "500",
+            "800",
+            "1000",
+            "1200"
+        ],
+        "correctIndex": 2,
+        "solution": "25000/25 = 1000."
+    },
+    {
+        "id": 63,
+        "level": "Tough",
+        "text": "Fill 4hr, Empty 6hr. Both open?",
+        "options": [
+            "8",
+            "10",
+            "12",
+            "14"
+        ],
+        "correctIndex": 2,
+        "solution": "1/4 - 1/6 = 1/12."
+    },
+    {
+        "id": 64,
+        "level": "Tough",
+        "text": "+10% then -10%. Net?",
+        "options": [
+            "0",
+            "+1%",
+            "-1%",
+            "-10%"
+        ],
+        "correctIndex": 2,
+        "solution": "1.1 * 0.9 = 0.99 (-1%)."
+    },
+    {
+        "id": 65,
+        "level": "Tough",
+        "text": "Tax 5% on 3-6L. Income 5L?",
+        "options": [
+            "10k",
+            "12.5k",
+            "15k",
+            "25k"
+        ],
+        "correctIndex": 0,
+        "solution": "5% of 2L = 10k."
+    },
+    {
+        "id": 66,
+        "level": "Tough",
+        "text": "Deriv of x^2?",
+        "options": [
+            "x",
+            "2x",
+            "x^3",
+            "1"
+        ],
+        "correctIndex": 1,
+        "solution": "2x."
+    },
+    {
+        "id": 67,
+        "level": "Tough",
+        "text": "Sum 1 to 50?",
+        "options": [
+            "1225",
+            "1250",
+            "1275",
+            "1300"
+        ],
+        "correctIndex": 2,
+        "solution": "50*51/2 = 1275."
+    },
+    {
+        "id": 68,
+        "level": "Tough",
+        "text": "Train crosses platform of same length in 30s @ 72km/h. Length?",
+        "options": [
+            "200",
+            "300",
+            "400",
+            "500"
+        ],
+        "correctIndex": 1,
+        "solution": "600m total / 2 = 300m."
+    },
+    {
+        "id": 69,
+        "level": "Tough",
+        "text": "Dice sum 7 prob?",
+        "options": [
+            "1/6",
+            "1/12",
+            "1/9",
+            "5/36"
+        ],
+        "correctIndex": 0,
+        "solution": "6/36 = 1/6."
+    },
+    {
+        "id": 70,
+        "level": "Tough",
+        "text": "AND gate output 1 when?",
+        "options": [
+            "OR",
+            "AND",
+            "XOR",
+            "NOT"
+        ],
+        "correctIndex": 1,
+        "solution": "Inputs 1,1."
+    },
+    {
+        "id": 71,
+        "level": "Tough",
+        "text": "2^10 bytes?",
+        "options": [
+            "1 KB",
+            "1 MB",
+            "1 GB",
+            "100 B"
+        ],
+        "correctIndex": 0,
+        "solution": "1024 B = 1 KB."
+    },
+    {
+        "id": 72,
+        "level": "Tough",
+        "text": "Mode of 2,3,2,5,2,6,7?",
+        "options": [
+            "3",
+            "5",
+            "2",
+            "7"
+        ],
+        "correctIndex": 2,
+        "solution": "2 is most freq."
+    },
+    {
+        "id": 73,
+        "level": "Tough",
+        "text": "Triangle A=60, B=60. C?",
+        "options": [
+            "40",
+            "60",
+            "80",
+            "90"
+        ],
+        "correctIndex": 1,
+        "solution": "180-120=60."
+    },
+    {
+        "id": 74,
+        "level": "Tough",
+        "text": "sin(90)?",
+        "options": [
+            "0",
+            "0.5",
+            "1",
+            "inf"
+        ],
+        "correctIndex": 2,
+        "solution": "1."
+    },
+    {
+        "id": 75,
+        "level": "Tough",
+        "text": "Binary 10?",
+        "options": [
+            "1000",
+            "1010",
+            "1100",
+            "1001"
+        ],
+        "correctIndex": 1,
+        "solution": "1010."
+    }
+]

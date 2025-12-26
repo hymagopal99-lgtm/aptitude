@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verbal Aptitude Test</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Verbal Aptitude Master</h1>
+            <p>Enhance your vocabulary and reading skills</p>
+        </header>
+
+        <main id="main-content">
+            <!-- User Registration / Welcome Screen -->
+            <section id="welcome-screen" class="screen active">
+                <div class="glass-card">
+                    <h2>Welcome</h2>
+                    <p>Enter your name to start the test.</p>
+                    <input type="text" id="username" placeholder="Your Name" />
+                    <div class="level-selection">
+                        <h3>Select Difficulty</h3>
+                        <div class="level-options">
+                            <button class="level-btn" data-level="easy">
+                                <span class="icon">🌱</span> Easy
+                            </button>
+                            <button class="level-btn" data-level="intermediate">
+                                <span class="icon">🚀</span> Intermediate
+                            </button>
+                            <button class="level-btn" data-level="tough">
+                                <span class="icon">🔥</span> Tough
+                            </button>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 20px;">
+                        <label for="question-set"
+                            style="color: var(--text-muted); display: block; margin-bottom: 5px;">Question Set:</label>
+                        <select id="question-set"
+                            style="width: 100%; padding: 10px; border-radius: 10px; background: rgba(0,0,0,0.3); color: white; border: 1px solid var(--glass-border);">
+                            <option value="current">Set 3 (Expert - Very Hard)</option>
+                            <option value="backup2">Set 2 (Hard)</option>
+                            <option value="backup1">Set 1 (Original)</option>
+                        </select>
+                    </div>
+
+                    <button id="start-btn" class="primary-btn" disabled>Start Test</button>
+                </div>
+            </section>
+
+            <!-- Quiz Screen -->
+            <section id="quiz-screen" class="screen hidden">
+                <div class="quiz-header">
+                    <div class="timer">Time: <span id="time-display">00:00</span></div>
+                    <div class="progress">Question <span id="current-q">1</span> / <span id="total-q">25</span></div>
+                </div>
+
+                <div class="question-container glass-card">
+                    <h3 id="question-text">Question goes here...</h3>
+                    <div id="options-container" class="options-grid">
+                        <!-- Options will be injected here -->
+                    </div>
+                </div>
+
+                <div class="controls">
+                    <button id="pause-btn" class="control-btn">Pause</button>
+                    <button id="save-btn" class="control-btn">Save Progress</button>
+                    <button id="exit-btn" class="control-btn warning">Exit</button>
+                </div>
+            </section>
+
+            <!-- Pause Screen -->
+            <section id="pause-screen" class="screen hidden overlay">
+                <div class="glass-card modal">
+                    <h2>Game Paused</h2>
+                    <button id="resume-btn" class="primary-btn">Resume</button>
+                    <button id="pause-home-btn" class="secondary-btn" style="margin-top: 10px; width: 100%;">Go to
+                        Home</button>
+                </div>
+            </section>
+
+            <!-- Result Screen -->
+            <section id="result-screen" class="screen hidden">
+                <div class="glass-card">
+                    <h2>Test Completed!</h2>
+                    <p class="score-display">Score: <span id="final-score">0</span> / <span id="total-score">0</span>
+                    </p>
+                    <button id="view-answers-btn" class="secondary-btn">View Answer Key</button>
+                    <button id="restart-btn" class="primary-btn">Take Another Test</button>
+                </div>
+            </section>
+
+            <!-- Answer Key Screen -->
+            <section id="answers-screen" class="screen hidden">
+                <div class="glass-card full-width">
+                    <h2>Answer Key & Explanations</h2>
+                    <button id="back-to-results-btn" class="secondary-btn small">Back to Results</button>
+                    <div id="answers-list" class="answers-container">
+                        <!-- Answers injected here -->
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="questions.js"></script>
+    <script src="questions_backup_v1.js"></script>
+    <script src="questions_backup_v2.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logical Mastery - Aptitude Test</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-orb orb-1"></div>
+    <div class="background-orb orb-2"></div>
+
+    <div class="app-container">
+        <!-- Welcome Screen -->
+        <section id="welcome-screen" class="screen active">
+            <header class="app-header">
+                <div class="logo">Logic<span>Master</span></div>
+                <div class="theme-toggle">
+                    <!-- Icon placeholder -->
+                </div>
+            </header>
+
+            <div class="welcome-content">
+                <h1>Unlock Your <br><span class="highlight">Analytical Potential</span></h1>
+                <p>Challenge yourself with our adaptive logical reasoning system.</p>
+
+                <div class="input-group">
+                    <input type="text" id="username-input" placeholder="Enter your name" autocomplete="off">
+                </div>
+
+                <div class="action-buttons">
+                    <button id="btn-start" class="btn primary">Start New Test</button>
+                    <button id="btn-load" class="btn secondary" disabled>Resume Saved</button>
+                </div>
+            </div>
+
+            <div class="footer-stats">
+                <div class="stat-item">
+                    <span class="label">Levels</span>
+                    <span class="value">03</span>
+                </div>
+                <div class="stat-item">
+                    <span class="label">Questions</span>
+                    <span class="value">75</span>
+                </div>
+                <div class="stat-item">
+                    <span class="label">Time</span>
+                    <span class="value">Untimed</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Test Screen -->
+        <section id="test-screen" class="screen">
+            <header class="test-header">
+                <div class="level-indicator">
+                    <span class="level-label">Level</span>
+                    <span id="current-level-name" class="level-name">Easy</span>
+                </div>
+                <div class="timer-display">
+                    <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                    <span id="timer">00:00</span>
+                </div>
+                <button id="btn-pause" class="btn-icon">
+                    <span class="icon-pause">||</span>
+                </button>
+            </header>
+
+            <div class="progress-bar-container">
+                <div id="progress-fill" class="progress-fill" style="width: 0%"></div>
+            </div>
+
+            <div class="question-container">
+                <div class="question-header">
+                    <span class="q-number">Question <span id="q-current">1</span>/<span id="q-total">10</span></span>
+                    <span class="q-category" id="q-category">Pattern</span>
+                </div>
+                <h2 id="question-text" class="question-text">
+                    Loading question...
+                </h2>
+                <div id="options-container" class="options-grid">
+                    <!-- Options will be injected here -->
+                </div>
+            </div>
+
+            <div class="test-controls">
+                <button id="btn-exit" class="btn link-danger">Exit Test</button>
+                <!-- Next button appears after selection -->
+            </div>
+        </section>
+
+        <!-- Pause Modal -->
+        <div id="pause-modal" class="modal">
+            <div class="modal-content glass-panel">
+                <h2>Test Paused</h2>
+                <div class="modal-actions">
+                    <button id="btn-resume" class="btn primary">Resume</button>
+                    <button id="btn-save-quit" class="btn secondary">Save & Quit</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Result Screen -->
+        <section id="result-screen" class="screen">
+            <div class="result-header">
+                <h2>Assessment Complete</h2>
+                <p>Great job, <span id="result-username">User</span>!</p>
+            </div>
+
+            <div class="score-card glass-panel">
+                <div class="total-score">
+                    <span class="score-label">Total Score</span>
+                    <span id="final-score" class="score-value">0/30</span>
+                </div>
+                <div class="level-breakdown">
+                    <div class="breakdown-item">
+                        <span>Easy</span>
+                        <span id="score-easy">0/10</span>
+                    </div>
+                    <div class="breakdown-item">
+                        <span>Intermediate</span>
+                        <span id="score-medium">0/10</span>
+                    </div>
+                    <div class="breakdown-item">
+                        <span>Tough</span>
+                        <span id="score-hard">0/10</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <button id="btn-review" class="btn primary">Review Answers</button>
+                <button id="btn-restart" class="btn secondary">Restart Test</button>
+            </div>
+        </section>
+
+        <!-- Review Screen -->
+        <section id="review-screen" class="screen">
+            <header class="review-header">
+                <button id="btn-back-result" class="btn-icon">←</button>
+                <h2>Detailed Review</h2>
+            </header>
+            <div id="review-list" class="review-list">
+                <!-- Review items injected here -->
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

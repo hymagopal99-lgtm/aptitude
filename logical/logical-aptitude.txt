@@ -1,0 +1,139 @@
+Create a complete Logical / Analytical Reasoning Aptitude Test System with the following requirements:
+
+1. Difficulty Levels
+
+Generate questions under these three levels:
+
+Easy Level (Basic Reasoning)
+
+Intermediate Level (Moderate Reasoning)
+
+Tough Level (Advanced Reasoning)
+
+Each level must include:
+
+10 multiple-choice questions (MCQs)
+
+4 answer options per question
+
+Only 1 correct answer
+
+2. Question Types to Include
+
+Use a mix of these reasoning categories:
+
+Easy Level
+
+Patterns
+
+Odd One Out
+
+Simple Sequences
+
+Analogy (basic)
+
+Directions
+
+Basic classification
+
+Intermediate Level
+
+Blood relations
+
+Calendar & clock reasoning
+
+Number series
+
+Coding–decoding
+
+Syllogisms (simple)
+
+Seating arrangement (simple)
+
+Tough Level
+
+Advanced seating arrangement
+
+Complex logical puzzles
+
+High-level syllogisms
+
+Data-based reasoning
+
+Verbal logic (critical reasoning)
+
+Network/flow-based logic puzzles
+
+3. Internet-Sourced Data
+
+Use real, verifiable data from the internet for creating logical reasoning questions wherever relevant.
+Examples:
+
+Real calendar dates
+
+Real train/flight timings
+
+Real sports match scores
+
+Real distances between cities
+
+Real demographics or statistics
+
+Cite all internet sources at the end of the test.
+
+4. Test Flow & User Controls
+
+Build the test as an interactive system with the following features:
+
+Essential Controls
+
+Start Test
+
+Pause Test
+
+Resume Test
+
+Exit Test
+
+Save User Data (store score, questions attempted, timestamp)
+
+Load Saved Data
+
+Restart Test
+
+Test Behavior
+
+Ask one question at a time.
+
+User selects an option (A/B/C/D).
+
+After all questions in all levels are finished:
+➤ Show full answer key
+➤ Show user score for each level + total score
+➤ Show detailed explanation for each answer
+
+Data Handling
+
+Store:
+
+Username
+
+Level completed
+
+Score
+
+Questions attempted
+
+Time spent per level
+
+User’s selected answers
+
+Allow user to:
+
+Save progress
+
+Continue later
+
+Exit at any point
+
+Resume from saved state

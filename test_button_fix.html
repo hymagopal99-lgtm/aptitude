@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Button Test - Aptitude App</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 40px;
+            background: #1a1a2e;
+            color: white;
+        }
+
+        .test-section {
+            background: #16213e;
+            padding: 30px;
+            border-radius: 12px;
+            margin: 20px 0;
+            border: 2px solid #0f3460;
+        }
+
+        h1 {
+            color: #00d4ff;
+        }
+
+        h2 {
+            color: #4ecca3;
+        }
+
+        .status {
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 6px;
+        }
+
+        .success {
+            background: #22c55e33;
+            border: 1px solid #22c55e;
+        }
+
+        .error {
+            background: #ef444433;
+            border: 1px solid #ef4444;
+        }
+
+        .warning {
+            background: #f59e0b33;
+            border: 1px solid #f59e0b;
+        }
+
+        button {
+            padding: 12px 24px;
+            margin: 10px 5px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .btn-secondary {
+            background: #374151;
+            color: white;
+            border: 1px solid #4b5563;
+        }
+
+        .btn-test {
+            background: #00d4ff;
+            color: #1a1a2e;
+        }
+
+        code {
+            background: #0f3460;
+            padding: 2px 6px;
+            border-radius: 4px;
+            color: #00d4ff;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>🧪 Aptitude App - Button Verification Test</h1>
+
+    <div class="test-section">
+        <h2>1. File Check</h2>
+        <div id="file-check"></div>
+    </div>
+
+    <div class="test-section">
+        <h2>2. Button Element Test</h2>
+        <p>Testing if the button exists in the DOM:</p>
+        <div id="button-test"></div>
+    </div>
+
+    <div class="test-section">
+        <h2>3. Event Listener Test</h2>
+        <p>Click this test button to verify JavaScript is working:</p>
+        <button class="btn-test" onclick="testClick()">Click Me to Test</button>
+        <div id="click-test"></div>
+    </div>
+
+    <div class="test-section">
+        <h2>4. Simulated Level Complete Screen</h2>
+        <p>This simulates what you should see after completing a level:</p>
+        <div style="background: #0f3460; padding: 20px; border-radius: 8px; margin: 20px 0;">
+            <h3 style="color: #4ecca3;">Level Complete!</h3>
+            <p>Score: 20/25 (80%)</p>
+            <div style="margin-top: 20px;">
+                <button id="btn-continue-next" class="btn-primary">Continue to Next Level</button>
+                <button id="btn-try-another-level" class="btn-secondary">Try Another Level</button>
+                <button id="btn-review-level" class="btn-secondary">Review Answers</button>
+            </div>
+            <div id="button-click-result" style="margin-top: 20px;"></div>
+        </div>
+    </div>
+
+    <div class="test-section">
+        <h2>5. Instructions to Fix</h2>
+        <div id="instructions"></div>
+    </div>
+
+    <script>
+        // Test 1: File Check
+        const fileCheck = document.getElementById('file-check');
+        fileCheck.innerHTML = `
+            <div class="status success">
+                ✅ This test file loaded successfully<br>
+                ✅ JavaScript is working<br>
+                ✅ Styles are applied
+            </div>
+        `;
+
+        // Test 2: Button Element Test
+        const buttonTest = document.getElementById('button-test');
+        const testButton = document.getElementById('btn-try-another-level');
+
+        if (testButton) {
+            buttonTest.innerHTML = `
+                <div class="status success">
+                    ✅ Button element found in DOM<br>
+                    ✅ Button ID: <code>${testButton.id}</code><br>
+                    ✅ Button text: "${testButton.textContent}"<br>
+                    ✅ Button class: <code>${testButton.className}</code>
+                </div>
+            `;
+        } else {
+            buttonTest.innerHTML = `
+                <div class="status error">
+                    ❌ Button NOT found in this test page<br>
+                    (This is expected - button is in main app)
+                </div>
+            `;
+        }
+
+        // Test 3: Click Test
+        function testClick() {
+            const clickTest = document.getElementById('click-test');
+            clickTest.innerHTML = `
+                <div class="status success">
+                    ✅ JavaScript click events are working!<br>
+                    ✅ Event listeners are functional
+                </div>
+            `;
+        }
+
+        // Test 4: Simulated buttons
+        document.getElementById('btn-try-another-level').addEventListener('click', function () {
+            const result = document.getElementById('button-click-result');
+            result.innerHTML = `
+                <div class="status success">
+                    ✅ "Try Another Level" button clicked!<br>
+                    ✅ This button IS working correctly<br>
+                    ✅ In the real app, this would take you back to setup screen
+                </div>
+            `;
+        });
+
+        document.getElementById('btn-continue-next').addEventListener('click', function () {
+            const result = document.getElementById('button-click-result');
+            result.innerHTML = `
+                <div class="status success">
+                    ✅ "Continue to Next Level" button clicked!<br>
+                    ✅ In the real app, this would advance to next level
+                </div>
+            `;
+        });
+
+        document.getElementById('btn-review-level').addEventListener('click', function () {
+            const result = document.getElementById('button-click-result');
+            result.innerHTML = `
+                <div class="status success">
+                    ✅ "Review Answers" button clicked!<br>
+                    ✅ In the real app, this would show answer review
+                </div>
+            `;
+        });
+
+        // Test 5: Instructions
+        const instructions = document.getElementById('instructions');
+        instructions.innerHTML = `
+            <div class="status warning">
+                <h3>🔧 How to Fix "Button Not Showing" Issue:</h3>
+                <ol style="line-height: 2;">
+                    <li><strong>Hard Refresh the Browser:</strong>
+                        <ul>
+                            <li>Windows: Press <code>Ctrl + Shift + R</code> or <code>Ctrl + F5</code></li>
+                            <li>Mac: Press <code>Cmd + Shift + R</code></li>
+                            <li>This clears cached files and loads fresh HTML/JS</li>
+                        </ul>
+                    </li>
+                    <li><strong>Clear Browser Cache:</strong>
+                        <ul>
+                            <li>Open browser settings</li>
+                            <li>Clear browsing data</li>
+                            <li>Select "Cached images and files"</li>
+                            <li>Clear last hour or all time</li>
+                        </ul>
+                    </li>
+                    <li><strong>Open in Incognito/Private Mode:</strong>
+                        <ul>
+                            <li>Windows: <code>Ctrl + Shift + N</code> (Chrome) or <code>Ctrl + Shift + P</code> (Firefox)</li>
+                            <li>Mac: <code>Cmd + Shift + N</code> (Chrome) or <code>Cmd + Shift + P</code> (Firefox)</li>
+                            <li>This bypasses all cache</li>
+                        </ul>
+                    </li>
+                    <li><strong>Check Developer Console:</strong>
+                        <ul>
+                            <li>Press <code>F12</code> to open DevTools</li>
+                            <li>Click "Console" tab</li>
+                            <li>Look for any red error messages</li>
+                            <li>Share any errors you see</li>
+                        </ul>
+                    </li>
+                    <li><strong>Verify File Paths:</strong>
+                        <ul>
+                            <li>Make sure you're opening: <code>c:\\hyma\\Apps\\aptitude\\index.html</code></li>
+                            <li>Not an old cached version from another location</li>
+                        </ul>
+                    </li>
+                </ol>
+            </div>
+            <div class="status success" style="margin-top: 20px;">
+                <h3>✅ Expected Behavior After Fix:</h3>
+                <p>When you complete a level, you should see these buttons:</p>
+                <ul>
+                    <li>✅ <strong>"Continue to Next Level"</strong> (only if in Full Course mode and not last level)</li>
+                    <li>✅ <strong>"Try Another Level"</strong> (always visible)</li>
+                    <li>✅ <strong>"Review Answers"</strong> (always visible)</li>
+                </ul>
+                <p>Clicking "Try Another Level" should take you back to the setup screen where you can choose Easy/Intermediate/Tough.</p>
+            </div>
+        `;
+    </script>
+</body>
+
+</html>

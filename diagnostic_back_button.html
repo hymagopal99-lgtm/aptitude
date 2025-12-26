@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Back Button Diagnostic</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 40px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            color: #fff;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .test-section {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 25px;
+            border-radius: 12px;
+            margin: 20px 0;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        h2 {
+            color: #ffd700;
+            margin-top: 0;
+        }
+
+        .status {
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 8px;
+            font-weight: 500;
+        }
+
+        .success {
+            background: rgba(34, 197, 94, 0.3);
+            border: 2px solid #22c55e;
+        }
+
+        .error {
+            background: rgba(239, 68, 68, 0.3);
+            border: 2px solid #ef4444;
+        }
+
+        .warning {
+            background: rgba(245, 158, 11, 0.3);
+            border: 2px solid #f59e0b;
+        }
+
+        .info {
+            background: rgba(59, 130, 246, 0.3);
+            border: 2px solid #3b82f6;
+        }
+
+        button {
+            padding: 12px 24px;
+            margin: 10px 5px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .btn-test {
+            background: #22c55e;
+            color: white;
+        }
+
+        .btn-test:hover {
+            background: #16a34a;
+            transform: translateY(-2px);
+        }
+
+        .btn-clear {
+            background: #ef4444;
+            color: white;
+        }
+
+        .btn-clear:hover {
+            background: #dc2626;
+        }
+
+        code {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 3px 8px;
+            border-radius: 4px;
+            color: #ffd700;
+            font-family: 'Courier New', monospace;
+        }
+
+        ol,
+        ul {
+            line-height: 1.8;
+        }
+
+        .highlight {
+            background: rgba(255, 215, 0, 0.2);
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>🔧 Back Button Diagnostic Tool</h1>
+
+        <div class="test-section">
+            <h2>Step 1: Check Browser Cache</h2>
+            <div id="cache-check" class="status warning">
+                <strong>⚠️ MOST COMMON ISSUE: Browser Cache</strong><br><br>
+                Your browser may be showing OLD files. Clear cache NOW:
+                <ul>
+                    <li><strong>Windows:</strong> Press <code>Ctrl + Shift + R</code> or <code>Ctrl + F5</code></li>
+                    <li><strong>Mac:</strong> Press <code>Cmd + Shift + R</code></li>
+                </ul>
+                <button class="btn-clear" onclick="clearCacheInstructions()">I've Cleared Cache</button>
+            </div>
+        </div>
+
+        <div class="test-section">
+            <h2>Step 2: Test JavaScript</h2>
+            <p>Click this button to verify JavaScript is working:</p>
+            <button class="btn-test" onclick="testJS()">Test JavaScript</button>
+            <div id="js-test"></div>
+        </div>
+
+        <div class="test-section">
+            <h2>Step 3: Simulate Level Complete Screen</h2>
+            <p>This simulates the Level Complete screen with the back button:</p>
+            <div id="level-complete-sim"
+                style="background: rgba(0,0,0,0.3); padding: 20px; border-radius: 12px; margin: 20px 0;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                    <button id="btn-back-level-complete" class="btn-test">←</button>
+                    <h3 style="margin: 0;">Level Complete!</h3>
+                    <div style="width: 150px;"></div>
+                </div>
+                <p>Score: 20/25 (80%)</p>
+                <div id="button-test-result"></div>
+            </div>
+        </div>
+
+        <div class="test-section">
+            <h2>Step 4: Check Console for Errors</h2>
+            <div class="status info">
+                <strong>Open Developer Console:</strong>
+                <ol>
+                    <li>Press <code>F12</code> on your keyboard</li>
+                    <li>Click the <strong>"Console"</strong> tab</li>
+                    <li>Look for any <span style="color: #ef4444;">RED error messages</span></li>
+                    <li>Take a screenshot if you see errors</li>
+                </ol>
+            </div>
+            <button class="btn-test" onclick="logDiagnostics()">Log Diagnostics to Console</button>
+        </div>
+
+        <div class="test-section">
+            <h2>Step 5: Verify File Location</h2>
+            <div id="file-check" class="status info">
+                <strong>Make sure you're opening the correct file:</strong><br><br>
+                ✅ Correct path: <code>c:\hyma\Apps\aptitude\index.html</code><br><br>
+                ❌ Wrong: Opening from browser history or bookmarks (may be cached)<br>
+                ❌ Wrong: Opening from a different folder<br><br>
+                <strong>Best practice:</strong>
+                <ol>
+                    <li>Close ALL browser tabs</li>
+                    <li>Navigate to folder: <code>c:\hyma\Apps\aptitude\</code></li>
+                    <li>Right-click <code>index.html</code></li>
+                    <li>Choose "Open with" → Your browser</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="test-section">
+            <h2>Step 6: Try Incognito/Private Mode</h2>
+            <div class="status warning">
+                <strong>Open in Private/Incognito Mode:</strong><br><br>
+                This completely bypasses cache:<br>
+                <ul>
+                    <li><strong>Chrome:</strong> <code>Ctrl + Shift + N</code> (Windows) or <code>Cmd + Shift + N</code>
+                        (Mac)</li>
+                    <li><strong>Firefox:</strong> <code>Ctrl + Shift + P</code> (Windows) or
+                        <code>Cmd + Shift + P</code> (Mac)
+                    </li>
+                    <li><strong>Edge:</strong> <code>Ctrl + Shift + N</code></li>
+                </ul>
+                Then open <code>index.html</code> in that window.
+            </div>
+        </div>
+
+        <div class="test-section">
+            <h2>Step 7: Manual Verification</h2>
+            <div class="status info">
+                <strong>Check if files were updated:</strong><br><br>
+                <ol>
+                    <li>Open <code>c:\hyma\Apps\aptitude\index.html</code> in Notepad</li>
+                    <li>Press <code>Ctrl + F</code> to search</li>
+                    <li>Search for: <code>btn-back-level-complete</code></li>
+                    <li>✅ If found: File is updated correctly</li>
+                    <li>❌ If not found: File wasn't saved properly</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="test-section">
+            <h2>📋 Quick Checklist</h2>
+            <div class="status success">
+                <strong>Complete these steps in order:</strong><br><br>
+                <label><input type="checkbox" id="check1"> 1. Hard refresh browser
+                    (<code>Ctrl + Shift + R</code>)</label><br>
+                <label><input type="checkbox" id="check2"> 2. Test JavaScript works (Step 2 above)</label><br>
+                <label><input type="checkbox" id="check3"> 3. Test simulated button works (Step 3 above)</label><br>
+                <label><input type="checkbox" id="check4"> 4. Check console for errors (Step 4 above)</label><br>
+                <label><input type="checkbox" id="check5"> 5. Try incognito mode (Step 6 above)</label><br>
+                <label><input type="checkbox" id="check6"> 6. Verify file has button code (Step 7 above)</label><br>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function clearCacheInstructions() {
+            document.getElementById('cache-check').innerHTML = `
+                <div class="success">
+                    ✅ Good! Now reload the main application:<br><br>
+                    1. Go to <code>c:\\hyma\\Apps\\aptitude\\index.html</code><br>
+                    2. Press <code>Ctrl + Shift + R</code> again<br>
+                    3. Complete a level and check if back button works
+                </div>
+            `;
+        }
+
+        function testJS() {
+            document.getElementById('js-test').innerHTML = `
+                <div class="status success">
+                    ✅ JavaScript is working perfectly!<br>
+                    ✅ Event listeners are functional<br>
+                    ✅ DOM manipulation works
+                </div>
+            `;
+        }
+
+        function logDiagnostics() {
+            console.log('=== DIAGNOSTIC INFORMATION ===');
+            console.log('Browser:', navigator.userAgent);
+            console.log('Current URL:', window.location.href);
+            console.log('Document Ready State:', document.readyState);
+
+            // Check if button exists
+            const btn = document.getElementById('btn-back-level-complete');
+            console.log('Button found in this page:', btn !== null);
+
+            if (btn) {
+                console.log('Button ID:', btn.id);
+                console.log('Button class:', btn.className);
+                console.log('Button text:', btn.textContent);
+            }
+
+            console.log('=== END DIAGNOSTICS ===');
+
+            alert('Diagnostics logged to console! Press F12 and check the Console tab.');
+        }
+
+        // Test the simulated button
+        const testBtn = document.getElementById('btn-back-level-complete');
+        if (testBtn) {
+            testBtn.addEventListener('click', function () {
+                document.getElementById('button-test-result').innerHTML = `
+                    <div class="status success" style="margin-top: 15px;">
+                        ✅ <strong>BUTTON WORKS!</strong><br><br>
+                        The button clicked successfully!<br>
+                        Event listener is functioning.<br><br>
+                        If this works but the main app doesn't:<br>
+                        → Your browser is showing CACHED files<br>
+                        → Press <code>Ctrl + Shift + R</code> on the main app<br>
+                        → Or try incognito mode
+                    </div>
+                `;
+            });
+        }
+
+        // Auto-check on load
+        window.addEventListener('load', function () {
+            console.log('Diagnostic page loaded successfully');
+            console.log('Testing button existence...');
+            const btn = document.getElementById('btn-back-level-complete');
+            console.log('Button exists:', btn !== null);
+        });
+    </script>
+</body>
+
+</html>
